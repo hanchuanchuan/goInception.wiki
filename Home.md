@@ -23,3 +23,14 @@ goInception
     
     可能是因为主机名过长导致的, 
     相关资料:  [gh-ost](https://github.com/github/gh-ost/issues/734)      [go-mysql](https://github.com/siddontang/go-mysql/issues/388)
+
+3. 网络问题导致源码无法运行    
+```shell
+# 使用替换的mod文件
+1. mv go.mod_wall go.mod 
+# 移除旧的校验和文件
+2. rm go.sum
+# 生成语法解析器
+3. make parser
+4. go build -o goInception tidb-server/main.go
+```
