@@ -6,7 +6,7 @@ goInception
 
 ### 常见问题汇总
 
-1. 启动后偶尔出现SIGHUP退出问题
+1. 启动后偶尔出现SIGHUP退出问题 (`v1.2.2-32`版本后不再出现该问题: [自动忽略终端连接断开信号,参数ignore_sighup](https://github.com/hanchuanchuan/goInception/pull/195))
 
     如果直接在命令行中用 nohup 启动程序，可能会因为 SIGHUP 信号而退出，建议把 nohup 放到脚本里面，如：
     ```bash
